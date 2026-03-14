@@ -14,18 +14,18 @@ charset-normalizer==3.4.3
 click==8.3.0
 colorama==0.4.6 ; sys_platform == 'win32'
 cramjam==2.11.0
-cryptography==45.0.7
+cryptography==46.0.5
 deepdiff==8.6.1
 docstring-parser==0.17.0
 fastparquet==2024.11.0
 firebase-admin==7.0.0
-flask==3.1.2
+flask==3.1.3
 fsspec==2025.9.0
 google-api-core==2.25.1
 google-api-python-client==2.182.0
 google-auth==2.40.3
 google-auth-httplib2==0.2.0
-google-cloud-aiplatform==1.115.0
+google-cloud-aiplatform==1.133.0
 google-cloud-bigquery==3.38.0
 google-cloud-core==2.4.3
 google-cloud-firestore==2.21.0
@@ -56,11 +56,11 @@ numpy==2.3.3
 ordered-set==4.1.0
 packaging==25.0
 pandas==2.3.2
-pillow==11.3.0
+pillow==12.1.1
 proto-plus==1.26.1
-protobuf==6.31.1
+protobuf==6.33.5
 pyarrow==21.0.0
-pyasn1==0.6.1
+pyasn1==0.6.2
 pyasn1-modules==0.4.2
 pycparser==2.22 ; platform_python_implementation != 'PyPy'
 pydantic==2.11.9
@@ -81,7 +81,7 @@ typing-extensions==4.15.0
 typing-inspection==0.4.1
 tzdata==2025.2
 uritemplate==4.2.0
-urllib3==2.5.0
+urllib3==2.6.3
 watchdog==6.0.0
 websockets==15.0.1
-werkzeug==3.1.3
+werkzeug==3.1.6
